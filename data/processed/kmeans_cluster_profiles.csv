@@ -1,0 +1,5 @@
+cluster,customers,recency_days,orders,spend,revenue,value_rank,name,revenue_share_pct,customer_share_pct
+3,1190,17.0,13.0,4891.5,12545255.9,7.0,High-value regulars,73.5,20.3
+2,1259,24.0,3.0,716.6,1055511.4,2.0,Recent mid-value,6.2,21.5
+0,1443,185.0,4.0,1452.9,2845920.5,3.0,Lapsing mid-value,16.7,24.7
+1,1960,402.0,1.0,275.6,621894.9,-2.0,Lapsed low-value,3.6,33.5

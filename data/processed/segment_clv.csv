@@ -1,0 +1,11 @@
+segment,customers,clv_12m_total,clv_12m_mean,p_alive_mean,clv_share_pct
+Champions,828,4500257.6,5435.09,0.99,50.06
+Loyal Customers,1153,2253765.06,1954.7,0.96,25.07
+Potential Loyalists,710,962399.73,1355.49,0.96,10.71
+At Risk,758,338410.93,446.45,0.67,3.76
+Hibernating,1511,315184.37,208.59,0.94,3.51
+About to Sleep,383,222158.33,580.05,0.97,2.47
+Need Attention,269,188212.29,699.67,0.93,2.09
+Promising,114,101715.97,892.25,1.0,1.13
+New Customers,54,64847.11,1200.87,1.0,0.72
+Can't Lose Them,72,42181.84,585.86,0.32,0.47

@@ -1,0 +1,283 @@
+{
+  "kpis": {
+    "revenue_total": 17068583,
+    "customers": 5852,
+    "orders": 36594,
+    "aov": 466.43,
+    "revenue_dec09_nov10": 8331355,
+    "customers_dec09_nov10": 4239,
+    "customers_dec10_nov11": 4293,
+    "revenue_dec10_nov11": 8225000,
+    "peak_month": "2010-11",
+    "peak_revenue": 1155978
+  },
+  "uk_revenue_share_pct": 83.7,
+  "cancel_rate_overall_pct": 4.2,
+  "rfm_segments": {
+    "Champions": {
+      "customers": 828,
+      "revenue": 8781435.0,
+      "avg_recency_days": 9.0,
+      "avg_orders": 19.3,
+      "avg_spend": 10605.6,
+      "median_spend": 3920.6,
+      "customer_share_pct": 14.1,
+      "revenue_share_pct": 51.4
+    },
+    "Loyal Customers": {
+      "customers": 1153,
+      "revenue": 4658944.5,
+      "avg_recency_days": 66.6,
+      "avg_orders": 9.8,
+      "avg_spend": 4040.7,
+      "median_spend": 2488.5,
+      "customer_share_pct": 19.7,
+      "revenue_share_pct": 27.3
+    },
+    "At Risk": {
+      "customers": 758,
+      "revenue": 1093622.1,
+      "avg_recency_days": 371.9,
+      "avg_orders": 3.9,
+      "avg_spend": 1442.8,
+      "median_spend": 934.2,
+      "customer_share_pct": 13.0,
+      "revenue_share_pct": 6.4
+    },
+    "Potential Loyalists": {
+      "customers": 710,
+      "revenue": 812033.1,
+      "avg_recency_days": 26.1,
+      "avg_orders": 2.6,
+      "avg_spend": 1143.7,
+      "median_spend": 678.2,
+      "customer_share_pct": 12.1,
+      "revenue_share_pct": 4.8
+    },
+    "Hibernating": {
+      "customers": 1511,
+      "revenue": 620553.6,
+      "avg_recency_days": 456.9,
+      "avg_orders": 1.2,
+      "avg_spend": 410.7,
+      "median_spend": 277.9,
+      "customer_share_pct": 25.8,
+      "revenue_share_pct": 3.6
+    },
+    "Can't Lose Them": {
+      "customers": 72,
+      "revenue": 503405.1,
+      "avg_recency_days": 327.8,
+      "avg_orders": 16.4,
+      "avg_spend": 6991.7,
+      "median_spend": 3863.8,
+      "customer_share_pct": 1.2,
+      "revenue_share_pct": 2.9
+    },
+    "Need Attention": {
+      "customers": 269,
+      "revenue": 338507.9,
+      "avg_recency_days": 113.0,
+      "avg_orders": 3.1,
+      "avg_spend": 1258.4,
+      "median_spend": 928.1,
+      "customer_share_pct": 4.6,
+      "revenue_share_pct": 2.0
+    },
+    "About to Sleep": {
+      "customers": 383,
+      "revenue": 205450.0,
+      "avg_recency_days": 105.9,
+      "avg_orders": 1.4,
+      "avg_spend": 536.4,
+      "median_spend": 358.8,
+      "customer_share_pct": 6.5,
+      "revenue_share_pct": 1.2
+    },
+    "Promising": {
+      "customers": 114,
+      "revenue": 35832.0,
+      "avg_recency_days": 38.8,
+      "avg_orders": 1.0,
+      "avg_spend": 314.3,
+      "median_spend": 221.6,
+      "customer_share_pct": 1.9,
+      "revenue_share_pct": 0.2
+    },
+    "New Customers": {
+      "customers": 54,
+      "revenue": 18799.4,
+      "avg_recency_days": 10.9,
+      "avg_orders": 1.0,
+      "avg_spend": 348.1,
+      "median_spend": 258.1,
+      "customer_share_pct": 0.9,
+      "revenue_share_pct": 0.1
+    }
+  },
+  "top20pct_revenue_share": 77.2,
+  "one_time_buyers_pct": 27.6,
+  "kmeans": {
+    "k": 4,
+    "silhouette": {
+      "2": 0.44,
+      "3": 0.351,
+      "4": 0.367,
+      "5": 0.344,
+      "6": 0.335,
+      "7": 0.314,
+      "8": 0.293
+    },
+    "profiles": {
+      "High-value regulars": {
+        "customers": 1190,
+        "recency_days": 17.0,
+        "orders": 13.0,
+        "spend": 4891.5,
+        "revenue": 12545255.9,
+        "revenue_share_pct": 73.5,
+        "customer_share_pct": 20.3
+      },
+      "Recent mid-value": {
+        "customers": 1259,
+        "recency_days": 24.0,
+        "orders": 3.0,
+        "spend": 716.6,
+        "revenue": 1055511.4,
+        "revenue_share_pct": 6.2,
+        "customer_share_pct": 21.5
+      },
+      "Lapsing mid-value": {
+        "customers": 1443,
+        "recency_days": 185.0,
+        "orders": 4.0,
+        "spend": 1452.9,
+        "revenue": 2845920.5,
+        "revenue_share_pct": 16.7,
+        "customer_share_pct": 24.7
+      },
+      "Lapsed low-value": {
+        "customers": 1960,
+        "recency_days": 402.0,
+        "orders": 1.0,
+        "spend": 275.6,
+        "revenue": 621894.9,
+        "revenue_share_pct": 3.6,
+        "customer_share_pct": 33.5
+      }
+    }
+  },
+  "cohorts": {
+    "dec2009_size": 951,
+    "dec2009_m1": 35.0,
+    "dec2009_m12": 37.6,
+    "dec2009_m23": 40.6,
+    "later_2010_cohorts_mean_m1": 19.8,
+    "later_2010_cohorts_mean_m3": 21.5,
+    "later_2010_cohorts_mean_m12": 17.9
+  },
+  "clv_validation": {
+    "calibration_end": "2011-06-09",
+    "holdout_weeks": 26.1,
+    "customers": 4944,
+    "pred_total_purchases": 7645,
+    "actual_total_purchases": 7753,
+    "mae_bgnbd": 1.045,
+    "mae_naive_rate": 1.09,
+    "corr_purchases": 0.85,
+    "pred_revenue": 3689398,
+    "actual_revenue": 4522860,
+    "corr_revenue": 0.824,
+    "bgnbd_params": {
+      "r": 0.6831,
+      "alpha": 9.4827,
+      "a": 0.152,
+      "b": 3.3121,
+      "ll": -58257.1071
+    },
+    "gg_params": {
+      "p": 2.4292,
+      "q": 3.4884,
+      "v": 412.0303
+    }
+  },
+  "clv_12m": {
+    "total": 8989133,
+    "median": 597.57,
+    "mean": 1536.08,
+    "top10pct_share": 57.6,
+    "by_segment": {
+      "Champions": {
+        "customers": 828,
+        "clv_12m_total": 4500257.6,
+        "clv_12m_mean": 5435.1,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 50.1
+      },
+      "Loyal Customers": {
+        "customers": 1153,
+        "clv_12m_total": 2253765.1,
+        "clv_12m_mean": 1954.7,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 25.1
+      },
+      "Potential Loyalists": {
+        "customers": 710,
+        "clv_12m_total": 962399.7,
+        "clv_12m_mean": 1355.5,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 10.7
+      },
+      "At Risk": {
+        "customers": 758,
+        "clv_12m_total": 338410.9,
+        "clv_12m_mean": 446.5,
+        "p_alive_mean": 0.7,
+        "clv_share_pct": 3.8
+      },
+      "Hibernating": {
+        "customers": 1511,
+        "clv_12m_total": 315184.4,
+        "clv_12m_mean": 208.6,
+        "p_alive_mean": 0.9,
+        "clv_share_pct": 3.5
+      },
+      "About to Sleep": {
+        "customers": 383,
+        "clv_12m_total": 222158.3,
+        "clv_12m_mean": 580.0,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 2.5
+      },
+      "Need Attention": {
+        "customers": 269,
+        "clv_12m_total": 188212.3,
+        "clv_12m_mean": 699.7,
+        "p_alive_mean": 0.9,
+        "clv_share_pct": 2.1
+      },
+      "Promising": {
+        "customers": 114,
+        "clv_12m_total": 101716.0,
+        "clv_12m_mean": 892.2,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 1.1
+      },
+      "New Customers": {
+        "customers": 54,
+        "clv_12m_total": 64847.1,
+        "clv_12m_mean": 1200.9,
+        "p_alive_mean": 1.0,
+        "clv_share_pct": 0.7
+      },
+      "Can't Lose Them": {
+        "customers": 72,
+        "clv_12m_total": 42181.8,
+        "clv_12m_mean": 585.9,
+        "p_alive_mean": 0.3,
+        "clv_share_pct": 0.5
+      }
+    },
+    "at_risk_cant_lose_clv": 380593
+  }
+}

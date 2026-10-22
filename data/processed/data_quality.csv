@@ -1,0 +1,11 @@
+step,value
+raw rows (both sheets),1067371
+after removing exact duplicate lines,1033036
+after removing postage/fees/manual adjustments,1027318
+after removing zero/negative price lines,1021332
+"sales lines (no cancellations, quantity > 0)",1003417
+sales lines with a customer ID,776579
+cancellation lines (kept for returns analysis),17915
+unique customers,5852
+unique invoices,36594
+share of sales revenue without customer ID (%),13.1

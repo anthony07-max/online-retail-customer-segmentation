@@ -1,0 +1,11 @@
+.venv/
+data/raw/
+data/interim/
+__pycache__/
+*.pyc
+*.parquet
+*.duckdb
+*.zip
+*.xlsx
+.DS_Store
+.streamlit/secrets.toml

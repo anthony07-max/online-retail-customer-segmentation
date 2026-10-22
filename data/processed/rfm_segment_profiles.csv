@@ -1,0 +1,11 @@
+segment,customers,revenue,avg_recency_days,avg_orders,avg_spend,median_spend,customer_share_pct,revenue_share_pct,recommended_action
+Champions,828,8781435.03,9.01,19.27,10605.6,3920.62,14.15,51.45,"Reward and retain: early access, loyalty tier, ask for reviews and referrals. Do not discount."
+Loyal Customers,1153,4658944.46,66.59,9.76,4040.72,2488.49,19.7,27.3,Upsell higher-value ranges and bundles; membership or volume pricing.
+At Risk,758,1093622.08,371.95,3.91,1442.77,934.19,12.95,6.41,"High-priority win-back: personal outreach, account manager call for wholesale buyers."
+Potential Loyalists,710,812033.1,26.08,2.58,1143.71,678.24,12.13,4.76,"Nurture to a second/third order: onboarding series, recommendations from past baskets."
+Hibernating,1511,620553.6,456.94,1.25,410.69,277.94,25.82,3.64,Low-cost automated reactivation only; suppress from expensive campaigns.
+Can't Lose Them,72,503405.14,327.83,16.36,6991.74,3863.84,1.23,2.95,"Urgent win-back for formerly frequent buyers: survey why they left, tailored offer."
+Need Attention,269,338507.9,112.96,3.14,1258.39,928.1,4.6,1.98,Limited-time personalised offers based on previous categories.
+About to Sleep,383,205450.0,105.89,1.36,536.42,358.82,6.54,1.2,Reactivation email with best-sellers; low-cost incentive.
+Promising,114,35832.04,38.78,1.0,314.32,221.62,1.95,0.21,Build habit: replenishment reminders and seasonal catalogue.
+New Customers,54,18799.37,10.93,1.0,348.14,258.13,0.92,0.11,Welcome journey and a timed second-order incentive within 30 days.
